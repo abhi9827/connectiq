@@ -1,0 +1,47 @@
+# LINKLENS Provider Configuration
+# Controls which data sources are enabled during research operations
+
+providers:
+  github:
+    enabled: true
+    rate_limit_per_minute: 30
+    requires_auth: false
+    timeout_seconds: 10
+
+  youtube:
+    enabled: true
+    rate_limit_per_minute: 20
+    requires_auth: false
+    timeout_seconds: 10
+
+  web:
+    enabled: true
+    rate_limit_per_minute: 60
+    requires_auth: false
+    timeout_seconds: 15
+    max_redirects: 3
+    respect_robots_txt: true
+
+  reddit:
+    enabled: false
+    rate_limit_per_minute: 30
+    requires_auth: true
+    timeout_seconds: 10
+
+  linkedin:
+    enabled: false
+    rate_limit_per_minute: 10
+    requires_auth: true
+    note: "Official OAuth2/API authorization required only. No scraping permitted."
+
+  instagram:
+    enabled: false
+    rate_limit_per_minute: 10
+    requires_auth: true
+    note: "Official Graph API authorization required only. No scraping permitted."
+
+  facebook:
+    enabled: false
+    rate_limit_per_minute: 10
+    requires_auth: true
+    note: "Official Graph API authorization required only. No scraping permitted."

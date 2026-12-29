@@ -1,0 +1,18 @@
+{
+    "name": "ConnectIQ",
+    "short_name": "ConnectIQ",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#134E46",
+    "theme_color": "#134E46",
+    "description": "Discover shared interests from your own exported posts.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "connectiq.svg",
+            "sizes": "any",
+            "type": "image/svg+xml"
+        }
+    ]
+}
